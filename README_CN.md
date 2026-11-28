@@ -2,6 +2,10 @@
 
 [English](README.md) | 简体中文
 
+[![Language](https://img.shields.io/badge/语言-C%2B%2B20-blue)](#)
+[![Type](https://img.shields.io/badge/类型-解释器-red)](#)
+[![Status](https://img.shields.io/badge/状态-开发中-yellow)](#)
+
 一门使用现代 **C++20** 从零构建的轻量级、语法简洁的编程语言解释器。
 
 ## ✨ 核心特性
