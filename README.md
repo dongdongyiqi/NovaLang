@@ -1,6 +1,9 @@
 # Nova Programming Language (`.nv`)
 
 English | [简体中文](README_CN.md)
+[![Language](https://img.shields.io/badge/语言-C%2B%2B20-blue)](#)
+[![Type](https://img.shields.io/badge/类型-解释器-red)](#)
+[![Status](https://img.shields.io/badge/状态-开发中-yellow)](#)
 
 A lightweight, clean-syntax programming language interpreter built from scratch in modern **C++20**.
 
